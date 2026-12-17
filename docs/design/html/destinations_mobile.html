@@ -1,0 +1,241 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations (Mobile) — Discover Ethiopia</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-bg': '#FBF8F3',
+        'light-surface': '#FFFFFF',
+        'light-surface-alt': '#F3EEE6',
+        'light-on-surface': '#1E1B18',
+        'light-on-surface-muted': '#6B645C',
+        'light-border': '#E7E1D8',
+        'light-primary': '#1F6F50',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-hover': '#185A41',
+        'light-primary-soft': '#E3F1EA',
+        'light-on-primary-soft': '#1F6F50',
+        'light-accent': '#E3A82B',
+        'light-accent-soft': '#FBF0D6',
+        'light-on-accent-soft': '#8A6110',
+        'light-danger': '#C0392B',
+        'light-on-danger': '#FFFFFF',
+        'light-danger-soft': '#FBE5E2',
+        'light-on-danger-soft': '#A3301F',
+        'light-success': '#2E7D4F',
+        'light-cat-history-bg': '#F3E8FF',
+        'light-cat-history-text': '#6B3FA0',
+        'light-cat-nature-bg': '#E3F1EA',
+        'light-cat-nature-text': '#1F6F50',
+        'light-cat-adventure-bg': '#FDE9DD',
+        'light-cat-adventure-text': '#AE4E1E',
+        'light-cat-culture-bg': '#FBF0D6',
+        'light-cat-culture-text': '#8A6110',
+        'light-cat-city-bg': '#E3EEF8',
+        'light-cat-city-text': '#2C5E8A',
+        'light-cat-food-bg': '#FBE5E2',
+        'light-cat-food-text': '#A3301F',
+        'dark-bg': '#14120F',
+        'dark-surface': '#1E1B17',
+        'dark-surface-alt': '#27231E',
+        'dark-on-surface': '#F3EEE7',
+        'dark-on-surface-muted': '#A39B91',
+        'dark-border': '#2E2A25',
+        'dark-primary': '#3FA37A',
+        'dark-on-primary': '#14120F',
+        'dark-primary-hover': '#4DB88B',
+        'dark-primary-soft': '#1C3229',
+        'dark-on-primary-soft': '#4DB88B',
+        'dark-accent': '#F0B940',
+        'dark-accent-soft': '#3A2F17',
+        'dark-on-accent-soft': '#F0B940',
+        'dark-danger': '#E5655A',
+        'dark-on-danger': '#14120F',
+        'dark-danger-soft': '#3A1E1B',
+        'dark-on-danger-soft': '#E5655A',
+        'dark-success': '#4CB97A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'space-1': '4px',
+        'space-2': '8px',
+        'space-3': '12px',
+        'space-4': '16px',
+        'space-5': '24px',
+        'space-6': '32px',
+        'space-7': '48px',
+        'space-8': '64px',
+        'space-9': '96px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'h1': ['"Fraunces"', 'sans-serif'],
+        'h2': ['"Fraunces"', 'sans-serif'],
+        'h3': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'small': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+        'ethiopic': ['"Noto Sans Ethiopic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'h1': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'h1-mobile': ['30px', { lineHeight: '36px', fontWeight: '700' }],
+        'h2': ['30px', { lineHeight: '38px', fontWeight: '600' }],
+        'h2-mobile': ['24px', { lineHeight: '30px', fontWeight: '600' }],
+        'h3': ['20px', { lineHeight: '26px', fontWeight: '600' }],
+        'h3-mobile': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '29px', fontWeight: '400' }],
+        'body': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'small': ['14px', { lineHeight: '21px', fontWeight: '500' }],
+        'caption': ['12px', { lineHeight: '17px', letterSpacing: '0.72px', fontWeight: '500' }],
+        'ethiopic': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'card-hover': '200ms',
+        'modal-enter': '200ms',
+        'page-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'modal-enter': '0ms',
+        'page-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'ease-out',
+        'modal-enter': 'ease-out',
+        'page-enter': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Noto+Sans+Ethiopic:wght@400;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>.no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{-ms-overflow-style:none;scrollbar-width:none}</style>
+</head>
+<body class="bg-light-bg text-light-on-surface dark:bg-dark-bg dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Mobile Navbar (64px) -->
+    <header class="sticky top-0 z-40 h-[64px] bg-light-surface/85 dark:bg-dark-surface/85 backdrop-blur-md border-b border-light-border dark:border-dark-border">
+      <div class="h-full px-space-4 flex items-center justify-between gap-space-3">
+        <a href="/" class="inline-flex items-center gap-space-2">
+          <span class="inline-flex items-center justify-center w-[28px] h-[28px] rounded-full bg-light-accent text-light-on-surface"><i data-lucide="sun" class="w-4 h-4" aria-hidden="true"></i></span>
+          <span class="font-display text-h3-mobile font-bold">Discover <span class="text-light-primary">Ethiopia</span></span>
+        </a>
+        <div class="flex items-center gap-space-2">
+          <a href="/planner" aria-label="My Trip (2 items)" class="relative inline-flex items-center justify-center w-[44px] h-[44px] rounded-full bg-light-surface border border-light-border">
+            <i data-lucide="luggage" class="w-5 h-5 text-light-primary" aria-hidden="true"></i>
+            <span class="absolute -top-space-1 -right-space-1 inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-light-accent text-light-on-surface font-caption text-caption font-semibold">2</span>
+          </a>
+          <button id="menu-open-btn" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded-full hover:bg-light-surface-alt"><i data-lucide="menu" class="w-6 h-6" aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- PageHeader (240px mobile) -->
+      <section class="relative h-[240px] flex items-end overflow-hidden bg-dark-bg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXE37EaV3zNF62pZ5ixQHcXqZZeMU7E4gN5du0MROWsRUqQCmmJ2dOJ5FaarDtYYg9I-QrWZ2QMoNRwG9PQRuUN55UOK03x7nW_i-SLX8relIXnhyYK9IWs5OjN03OfCpWksf2VdjT5A1torsYLzar_RnsK-yf5C5Y1Fua14aq5SvVynLdAcy1TPYb8FX7chpo2bIet0tAZFPoMmvJ-dU2RpTNxILKkZI31Kc4X3VC6IY57twkvAU" alt="Lalibela" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-bg/90 via-dark-bg/50 to-transparent" aria-hidden="true"></div>
+        <div class="relative z-10 w-full px-space-4 pb-space-5 flex flex-col gap-space-1">
+          <nav aria-label="Breadcrumb" class="font-small text-small text-light-on-primary/80">Home / <span>Destinations</span></nav>
+          <h1 class="font-h1 text-h1-mobile text-light-on-primary">Destinations</h1>
+          <p class="font-body text-body text-light-on-primary/90">Find the place that calls you.</p>
+        </div>
+      </section>
+
+      <!-- Mobile Sticky Filter Bar -->
+      <section class="sticky top-[64px] z-30 bg-light-bg/95 dark:bg-dark-bg/95 backdrop-blur-sm border-b border-light-border py-space-4 flex flex-col gap-space-3">
+        <div class="px-space-4 flex items-center gap-space-2">
+          <div class="relative flex-1">
+            <i data-lucide="search" class="w-5 h-5 text-light-on-surface-muted absolute left-space-3 top-1/2 -translate-y-1/2" aria-hidden="true"></i>
+            <input type="search" placeholder="Search destinations…" aria-label="Search destinations" class="w-full h-[48px] pl-[40px] pr-space-3 rounded-md bg-light-surface border border-light-border font-body text-body">
+          </div>
+          <button type="button" class="h-[48px] px-space-4 rounded-md bg-light-surface border border-light-border font-small text-small font-semibold inline-flex items-center gap-space-2 shrink-0">
+            <i data-lucide="sliders-horizontal" class="w-4 h-4" aria-hidden="true"></i>
+            <span>Filters</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-space-2 overflow-x-auto px-space-4 no-scrollbar">
+          <button type="button" class="shrink-0 h-[36px] px-space-4 rounded-full bg-light-primary-soft text-light-primary border border-light-primary font-small text-small font-medium">All</button>
+          <button type="button" class="shrink-0 h-[36px] px-space-4 rounded-full bg-light-surface border border-light-border font-small text-small font-medium">History</button>
+          <button type="button" class="shrink-0 h-[36px] px-space-4 rounded-full bg-light-surface border border-light-border font-small text-small font-medium">Nature</button>
+          <button type="button" class="shrink-0 h-[36px] px-space-4 rounded-full bg-light-surface border border-light-border font-small text-small font-medium">Adventure</button>
+          <button type="button" class="shrink-0 h-[36px] px-space-4 rounded-full bg-light-surface border border-light-border font-small text-small font-medium">Culture</button>
+          <button type="button" class="shrink-0 h-[36px] px-space-4 rounded-full bg-light-surface border border-light-border font-small text-small font-medium">City</button>
+        </div>
+      </section>
+
+      <!-- 1-column Card List -->
+      <section class="py-space-5 px-space-4 flex flex-col gap-space-4">
+        <p class="font-small text-small text-light-on-surface-muted">Showing <strong class="text-light-on-surface">10</strong> destinations</p>
+
+        <article class="bg-light-surface rounded-lg border border-light-border shadow-sm overflow-hidden">
+          <div class="relative aspect-[4/3]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXE37EaV3zNF62pZ5ixQHcXqZZeMU7E4gN5du0MROWsRUqQCmmJ2dOJ5FaarDtYYg9I-QrWZ2QMoNRwG9PQRuUN55UOK03x7nW_i-SLX8relIXnhyYK9IWs5OjN03OfCpWksf2VdjT5A1torsYLzar_RnsK-yf5C5Y1Fua14aq5SvVynLdAcy1TPYb8FX7chpo2bIet0tAZFPoMmvJ-dU2RpTNxILKkZI31Kc4X3VC6IY57twkvAU" alt="Lalibela" class="w-full h-full object-cover">
+            <span class="absolute bottom-space-3 left-space-3 h-[24px] px-space-3 rounded-full bg-light-cat-history-bg text-light-cat-history-text font-caption text-caption font-semibold inline-flex items-center">History</span>
+            <button type="button" aria-label="Add Lalibela to trip" class="absolute top-space-3 right-space-3 w-[40px] h-[40px] rounded-full bg-light-surface text-light-on-surface shadow-sm inline-flex items-center justify-center"><i data-lucide="plus" class="w-5 h-5" aria-hidden="true"></i></button>
+          </div>
+          <a href="/destinations/lalibela" class="p-space-4 flex flex-col gap-space-2">
+            <div class="flex items-center justify-between"><h3 class="font-h3 text-h3-mobile">Lalibela</h3><span class="inline-flex items-center gap-space-1 font-small text-small font-semibold"><i data-lucide="star" class="w-4 h-4 fill-light-accent text-light-accent" aria-hidden="true"></i> 4.9</span></div>
+            <p class="inline-flex items-center gap-space-1 font-small text-small text-light-on-surface-muted"><i data-lucide="map-pin" class="w-4 h-4" aria-hidden="true"></i> Amhara</p>
+            <p class="font-body text-body text-light-on-surface-muted line-clamp-2">Rock-hewn churches of the 12th century carved from living red volcanic stone.</p>
+          </a>
+        </article>
+
+        <article class="bg-light-surface rounded-lg border border-light-border shadow-sm overflow-hidden">
+          <div class="relative aspect-[4/3]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDyIAc8KJ2vthXRmrm3itXxdqyfvLDwTd62BUmCwv01hczY6oUYOReqxYzCV228Z8d0BY4d_o5avrqXZPmGSiUH_bu3HYcLktt4yXP_INuYGnpheBte97aTTW1X78Wjv3wRP7uJCSOmW9vaNBIA7P1mbrOHRd5x7MimGXKeBGcoxnandJrmVOVoFkr0bU-2TX7eG0NIWoUyvPz-DJNgFVJCX5s68-5Y_zE3Fo3p3kLrFLq8Sm0" alt="Simien Mountains" class="w-full h-full object-cover">
+            <span class="absolute bottom-space-3 left-space-3 h-[24px] px-space-3 rounded-full bg-light-cat-nature-bg text-light-cat-nature-text font-caption text-caption font-semibold inline-flex items-center">Nature</span>
+            <button type="button" aria-label="Add Simien Mountains to trip" class="absolute top-space-3 right-space-3 w-[40px] h-[40px] rounded-full bg-light-surface text-light-on-surface shadow-sm inline-flex items-center justify-center"><i data-lucide="plus" class="w-5 h-5" aria-hidden="true"></i></button>
+          </div>
+          <a href="/destinations/simien" class="p-space-4 flex flex-col gap-space-2">
+            <div class="flex items-center justify-between"><h3 class="font-h3 text-h3-mobile">Simien Mountains</h3><span class="inline-flex items-center gap-space-1 font-small text-small font-semibold"><i data-lucide="star" class="w-4 h-4 fill-light-accent text-light-accent" aria-hidden="true"></i> 4.9</span></div>
+            <p class="inline-flex items-center gap-space-1 font-small text-small text-light-on-surface-muted"><i data-lucide="map-pin" class="w-4 h-4" aria-hidden="true"></i> Amhara</p>
+            <p class="font-body text-body text-light-on-surface-muted line-clamp-2">Dramatic highland escarpments, Gelada baboons, and Ras Dashen peak.</p>
+          </a>
+        </article>
+
+        <article class="bg-light-surface rounded-lg border border-light-border shadow-sm overflow-hidden">
+          <div class="relative aspect-[4/3]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuQqVsMRPKPsQY8uJ_niXdwljSog5zEPDyVWCo_WBQwMJ5aH5CjsqQsLjX9_ei-PTk_YqGtKuq1yIIqn0Z2Le2xiiAoesL08J4U8w9OkPWYGSZAkXYSuig3jTXWLYdyaw9W9-gW3t6DviYRU4hQ2pJ_PGUJ46FnzMB-5vHCsqfXjSVv5Q8DuS1-UW4iR_MdY26ZAphFgDcc0J5JicvwduY1fnnaY95eJoxLoifQK2bFE73Gdom0g" alt="Danakil Depression" class="w-full h-full object-cover">
+            <span class="absolute bottom-space-3 left-space-3 h-[24px] px-space-3 rounded-full bg-light-cat-adventure-bg text-light-cat-adventure-text font-caption text-caption font-semibold inline-flex items-center">Adventure</span>
+            <button type="button" aria-label="Add Danakil Depression to trip" class="absolute top-space-3 right-space-3 w-[40px] h-[40px] rounded-full bg-light-surface text-light-on-surface shadow-sm inline-flex items-center justify-center"><i data-lucide="plus" class="w-5 h-5" aria-hidden="true"></i></button>
+          </div>
+          <a href="/destinations/danakil" class="p-space-4 flex flex-col gap-space-2">
+            <div class="flex items-center justify-between"><h3 class="font-h3 text-h3-mobile">Danakil Depression</h3><span class="inline-flex items-center gap-space-1 font-small text-small font-semibold"><i data-lucide="star" class="w-4 h-4 fill-light-accent text-light-accent" aria-hidden="true"></i> 4.8</span></div>
+            <p class="inline-flex items-center gap-space-1 font-small text-small text-light-on-surface-muted"><i data-lucide="map-pin" class="w-4 h-4" aria-hidden="true"></i> Afar</p>
+            <p class="font-body text-body text-light-on-surface-muted line-clamp-2">Acidic sulfur springs, salt flats, and the lava lake of Erta Ale.</p>
+          </a>
+        </article>
+      </section>
+    </main>
+
+    <footer class="bg-light-surface-alt pt-space-6 pb-space-5 px-space-4 border-t border-light-border font-small text-small text-light-on-surface-muted flex flex-col gap-space-2">
+      <span>© 2026 Discover Ethiopia · Built by our team of 8</span>
+      <a href="#" class="text-light-primary font-semibold">Back to top ↑</a>
+    </footer>
+  </div>
+  <script>document.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });</script>
+
+
+</body></html>

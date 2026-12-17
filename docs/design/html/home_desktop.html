@@ -1,0 +1,676 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Ethiopia — Land of Origins</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-bg': '#FBF8F3',
+        'light-surface': '#FFFFFF',
+        'light-surface-alt': '#F3EEE6',
+        'light-on-surface': '#1E1B18',
+        'light-on-surface-muted': '#6B645C',
+        'light-border': '#E7E1D8',
+        'light-primary': '#1F6F50',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-hover': '#185A41',
+        'light-primary-soft': '#E3F1EA',
+        'light-on-primary-soft': '#1F6F50',
+        'light-accent': '#E3A82B',
+        'light-accent-soft': '#FBF0D6',
+        'light-on-accent-soft': '#8A6110',
+        'light-danger': '#C0392B',
+        'light-on-danger': '#FFFFFF',
+        'light-danger-soft': '#FBE5E2',
+        'light-on-danger-soft': '#A3301F',
+        'light-success': '#2E7D4F',
+        'light-cat-history-bg': '#F3E8FF',
+        'light-cat-history-text': '#6B3FA0',
+        'light-cat-nature-bg': '#E3F1EA',
+        'light-cat-nature-text': '#1F6F50',
+        'light-cat-adventure-bg': '#FDE9DD',
+        'light-cat-adventure-text': '#AE4E1E',
+        'light-cat-culture-bg': '#FBF0D6',
+        'light-cat-culture-text': '#8A6110',
+        'light-cat-city-bg': '#E3EEF8',
+        'light-cat-city-text': '#2C5E8A',
+        'light-cat-food-bg': '#FBE5E2',
+        'light-cat-food-text': '#A3301F',
+        'dark-bg': '#14120F',
+        'dark-surface': '#1E1B17',
+        'dark-surface-alt': '#27231E',
+        'dark-on-surface': '#F3EEE7',
+        'dark-on-surface-muted': '#A39B91',
+        'dark-border': '#2E2A25',
+        'dark-primary': '#3FA37A',
+        'dark-on-primary': '#14120F',
+        'dark-primary-hover': '#4DB88B',
+        'dark-primary-soft': '#1C3229',
+        'dark-on-primary-soft': '#4DB88B',
+        'dark-accent': '#F0B940',
+        'dark-accent-soft': '#3A2F17',
+        'dark-on-accent-soft': '#F0B940',
+        'dark-danger': '#E5655A',
+        'dark-on-danger': '#14120F',
+        'dark-danger-soft': '#3A1E1B',
+        'dark-on-danger-soft': '#E5655A',
+        'dark-success': '#4CB97A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'space-1': '4px',
+        'space-2': '8px',
+        'space-3': '12px',
+        'space-4': '16px',
+        'space-5': '24px',
+        'space-6': '32px',
+        'space-7': '48px',
+        'space-8': '64px',
+        'space-9': '96px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'h1': ['"Fraunces"', 'sans-serif'],
+        'h2': ['"Fraunces"', 'sans-serif'],
+        'h3': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'small': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+        'ethiopic': ['"Noto Sans Ethiopic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'h1': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'h1-mobile': ['30px', { lineHeight: '36px', fontWeight: '700' }],
+        'h2': ['30px', { lineHeight: '38px', fontWeight: '600' }],
+        'h2-mobile': ['24px', { lineHeight: '30px', fontWeight: '600' }],
+        'h3': ['20px', { lineHeight: '26px', fontWeight: '600' }],
+        'h3-mobile': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '29px', fontWeight: '400' }],
+        'body': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'small': ['14px', { lineHeight: '21px', fontWeight: '500' }],
+        'caption': ['12px', { lineHeight: '17px', letterSpacing: '0.72px', fontWeight: '500' }],
+        'ethiopic': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'card-hover': '200ms',
+        'modal-enter': '200ms',
+        'page-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'modal-enter': '0ms',
+        'page-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'ease-out',
+        'modal-enter': 'ease-out',
+        'page-enter': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Noto+Sans+Ethiopic:wght@400;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    .tibeb-pattern {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px),
+                        linear-gradient(45deg, rgba(255, 255, 255, 0.06) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.06) 75%);
+      background-size: 24px 24px, 48px 48px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-bg text-light-on-surface dark:bg-dark-bg dark:text-dark-on-surface font-body antialiased selection:bg-light-primary-soft selection:text-light-primary">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-space-4 focus:left-space-4 focus:z-50 focus:px-space-4 focus:py-space-2 focus:rounded-md focus:bg-light-primary focus:text-light-on-primary font-small text-small">
+    Skip to content
+  </a>
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Sticky Navbar -->
+    <header id="site-navbar" class="fixed top-0 inset-x-0 z-40 h-[72px] transition-colors duration-state-change ease-state-change text-light-on-primary">
+      <div class="max-w-[1200px] mx-auto h-full px-space-6 flex items-center justify-between gap-space-5">
+        <a href="#top" class="inline-flex items-center gap-space-2 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-accent rounded-sm">
+          <span class="inline-flex items-center justify-center w-[28px] h-[28px] rounded-full bg-light-accent text-light-on-surface">
+            <i data-lucide="sun" class="w-4 h-4" aria-hidden="true"></i>
+          </span>
+          <span class="font-display text-h3 font-bold tracking-tight" data-design-text-token="h3">
+            Discover <span id="logo-accent" class="text-light-accent">Ethiopia</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-space-5">
+          <a href="/destinations" class="font-small text-small font-medium hover:text-light-accent transition-colors duration-state-change" data-design-text-token="small">Destinations</a>
+          <a href="/culture" class="font-small text-small font-medium hover:text-light-accent transition-colors duration-state-change" data-design-text-token="small">Culture</a>
+          <a href="/events" class="font-small text-small font-medium hover:text-light-accent transition-colors duration-state-change" data-design-text-token="small">Events</a>
+          <a href="/gallery" class="font-small text-small font-medium hover:text-light-accent transition-colors duration-state-change" data-design-text-token="small">Gallery</a>
+          <a href="/tools" class="font-small text-small font-medium hover:text-light-accent transition-colors duration-state-change" data-design-text-token="small">Tools</a>
+          <a href="/about" class="font-small text-small font-medium hover:text-light-accent transition-colors duration-state-change" data-design-text-token="small">About</a>
+        </nav>
+
+        <div class="flex items-center gap-space-3">
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded-full hover:bg-light-on-primary/15 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-accent transition-colors duration-state-change">
+            <i data-lucide="moon" class="w-5 h-5" aria-hidden="true"></i>
+          </button>
+
+          <a href="/planner" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-space-2 h-[44px] px-space-4 rounded-md bg-light-surface text-light-on-surface border border-light-border font-small text-small font-semibold hover:bg-light-surface-alt focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-primary/40 transition-colors duration-state-change">
+            <i data-lucide="luggage" class="w-4 h-4 text-light-primary" aria-hidden="true"></i>
+            <span data-design-text-token="small">My Trip</span>
+            <span id="trip-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-light-accent text-light-on-surface font-caption text-caption font-semibold tabular-nums">
+              <span data-design-text-token="caption">2</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="flex-1">
+      <!-- 3.1 Hero -->
+      <section id="top" class="relative min-h-[760px] flex items-center overflow-hidden bg-dark-bg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtWxuVFhzXFmBu2TvSwcJ9d9tjxqUUbUtNpMNHoUOrd0OqKP3gqcqUhTrA-8-rdV2XCAJQOrMZxeC8x8w7CNM-wPFYa7v2zo_xlfCUu3ot1coLvVYK7ZoEWk-ZVohhV7oQ35u1Xy0qV-J4aNTBr6C_AYenTZtrNKKxsYPYpF7W81iP08pBQOpmDbKr5sLP2anUn43kir2VVdaMjmEy0GO8h9neLFkw-Q83TU18TC__xFrTSzTZ23xIchFU3Xc69UE" alt="Simien Mountains in Ethiopia bathed in golden hour light above a sea of clouds" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-bg/80 via-dark-bg/50 to-dark-bg/20" aria-hidden="true"></div>
+        <div class="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-dark-bg/60 to-transparent" aria-hidden="true"></div>
+
+        <div class="relative z-10 w-full max-w-[1200px] mx-auto px-space-6 pt-space-8 pb-space-9">
+          <div class="max-w-[640px] flex flex-col gap-space-4">
+            <span class="font-caption text-caption uppercase text-light-accent font-semibold" data-design-text-token="caption">
+              LAND OF ORIGINS
+            </span>
+            <h1 class="font-display text-display text-light-on-primary text-balance" data-design-text-token="display">
+              Discover the heart of Ethiopia
+            </h1>
+            <p class="font-body text-body-lg text-light-on-primary/90 text-pretty" data-design-text-token="body-lg">
+              Ancient churches carved from rock, mountains above the clouds, and the world&#39;s first cup of coffee. Start planning your journey.
+            </p>
+            <div class="flex flex-wrap items-center gap-space-4 pt-space-2">
+              <a href="/destinations" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-space-2 h-[52px] px-space-6 rounded-md bg-light-primary text-light-on-primary font-body text-body font-semibold hover:bg-light-primary-hover focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-accent transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="body">Explore destinations</span>
+                <i data-lucide="arrow-right" class="w-5 h-5" aria-hidden="true"></i>
+              </a>
+              <a href="/planner" class="inline-flex items-center justify-center gap-space-2 h-[52px] px-space-6 rounded-md border-[1.5px] border-light-on-primary text-light-on-primary font-body text-body font-semibold hover:bg-light-on-primary/10 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-accent transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="body">Plan a trip</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#stats-strip" aria-label="Scroll to statistics" class="absolute bottom-space-8 left-1/2 -translate-x-1/2 z-10 w-[44px] h-[44px] inline-flex items-center justify-center rounded-full text-light-on-primary/80 hover:text-light-on-primary animate-bounce">
+          <i data-lucide="chevron-down" class="w-6 h-6" aria-hidden="true"></i>
+        </a>
+      </section>
+
+      <!-- 3.2 Quick stats strip -->
+      <section id="stats-strip" aria-label="Ethiopia quick facts" class="relative z-20 -mt-space-7 max-w-[1200px] mx-auto px-space-6">
+        <div class="bg-light-surface dark:bg-dark-surface rounded-lg border border-light-border dark:border-dark-border shadow-[0_4px_12px_rgba(30,27,24,0.08),0_2px_4px_rgba(30,27,24,0.06)] dark:shadow-none grid grid-cols-4 divide-x divide-light-border dark:divide-dark-border">
+          <div class="p-space-5 flex flex-col gap-space-1 text-center">
+            <span class="font-display text-h1 text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="h1">9</span>
+            <span class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="small">UNESCO World Heritage Sites</span>
+          </div>
+          <div class="p-space-5 flex flex-col gap-space-1 text-center">
+            <span class="font-display text-h1 text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="h1">80+</span>
+            <span class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="small">Languages spoken</span>
+          </div>
+          <div class="p-space-5 flex flex-col gap-space-1 text-center">
+            <span class="font-display text-h1 text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="h1">13</span>
+            <span class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="small">Months of sunshine</span>
+          </div>
+          <div class="p-space-5 flex flex-col gap-space-1 text-center">
+            <span class="font-display text-h1 text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="h1">3,000+</span>
+            <span class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="small">Years of history</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3.3 Featured destinations -->
+      <section class="py-space-9 max-w-[1200px] mx-auto px-space-6">
+        <div class="flex items-end justify-between gap-space-4 mb-space-6">
+          <div class="flex flex-col gap-space-2">
+            <span class="font-caption text-caption uppercase text-light-primary dark:text-dark-primary" data-design-text-token="caption">WHERE TO GO</span>
+            <h2 class="font-h2 text-h2 text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h2">Featured destinations</h2>
+          </div>
+          <a href="/destinations" class="inline-flex items-center gap-space-1 font-small text-small font-semibold text-light-primary dark:text-dark-primary hover:underline" data-design-text-token="small">
+            <span>View all destinations</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-space-5 items-stretch">
+          <!-- Card 1: Lalibela -->
+          <article class="relative group flex flex-col bg-light-surface dark:bg-dark-surface rounded-lg border border-light-border dark:border-dark-border shadow-[0_1px_2px_rgba(30,27,24,0.06),0_1px_3px_rgba(30,27,24,0.08)] dark:shadow-none hover:-translate-y-1 hover:shadow-[0_4px_12px_rgba(30,27,24,0.08),0_2px_4px_rgba(30,27,24,0.06)] transition-all duration-card-hover ease-card-hover overflow-hidden">
+            <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-alt dark:bg-dark-surface-alt">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXE37EaV3zNF62pZ5ixQHcXqZZeMU7E4gN5du0MROWsRUqQCmmJ2dOJ5FaarDtYYg9I-QrWZ2QMoNRwG9PQRuUN55UOK03x7nW_i-SLX8relIXnhyYK9IWs5OjN03OfCpWksf2VdjT5A1torsYLzar_RnsK-yf5C5Y1Fua14aq5SvVynLdAcy1TPYb8FX7chpo2bIet0tAZFPoMmvJ-dU2RpTNxILKkZI31Kc4X3VC6IY57twkvAU" alt="Bete Giyorgis rock-hewn church in Lalibela" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-card-hover ease-card-hover">
+              <span class="absolute bottom-space-3 left-space-3 inline-flex items-center h-[24px] px-space-3 rounded-full bg-light-cat-history-bg text-light-cat-history-text font-caption text-caption font-semibold" data-design-text-token="caption">History</span>
+              <button type="button" aria-label="Add Lalibela to trip" title="Add to trip" onclick="toggleTrip(this, &#39;Lalibela&#39;)" class="absolute top-space-3 right-space-3 w-[40px] h-[40px] rounded-full bg-light-surface text-light-on-surface shadow-[0_1px_2px_rgba(30,27,24,0.12)] inline-flex items-center justify-center hover:bg-light-primary-soft hover:text-light-primary transition-colors duration-state-change">
+                <i data-lucide="plus" class="w-5 h-5" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a href="/destinations/lalibela" class="p-space-5 flex-1 flex flex-col gap-space-2">
+              <div class="flex items-center justify-between gap-space-2">
+                <h3 class="font-h3 text-h3 text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h3">Lalibela</h3>
+                <span class="inline-flex items-center gap-space-1 font-small text-small font-semibold tabular-nums">
+                  <i data-lucide="star" class="w-4 h-4 fill-light-accent text-light-accent" aria-hidden="true"></i>
+                  <span data-design-text-token="small">4.9</span>
+                </span>
+              </div>
+              <p class="inline-flex items-center gap-space-1 font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted">
+                <i data-lucide="map-pin" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                <span data-design-text-token="small">Amhara</span>
+              </p>
+              <p class="font-body text-body text-light-on-surface-muted dark:text-dark-on-surface-muted line-clamp-2 flex-1" data-design-text-token="body">
+                Rock-hewn churches of the 12th century carved from living red volcanic stone.
+              </p>
+              <div class="pt-space-3 mt-space-1 border-t border-light-border dark:border-dark-border flex items-center justify-between">
+                <span class="inline-flex items-center gap-space-1 font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted">
+                  <i data-lucide="clock" class="w-4 h-4" aria-hidden="true"></i>
+                  <span data-design-text-token="small">2–3 days</span>
+                </span>
+                <span class="font-small text-small font-semibold text-light-primary dark:text-dark-primary" data-design-text-token="small">View →</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Card 2: Danakil Depression -->
+          <article class="relative group flex flex-col bg-light-surface dark:bg-dark-surface rounded-lg border border-light-border dark:border-dark-border shadow-[0_1px_2px_rgba(30,27,24,0.06),0_1px_3px_rgba(30,27,24,0.08)] dark:shadow-none hover:-translate-y-1 hover:shadow-[0_4px_12px_rgba(30,27,24,0.08),0_2px_4px_rgba(30,27,24,0.06)] transition-all duration-card-hover ease-card-hover overflow-hidden">
+            <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-alt dark:bg-dark-surface-alt">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuQqVsMRPKPsQY8uJ_niXdwljSog5zEPDyVWCo_WBQwMJ5aH5CjsqQsLjX9_ei-PTk_YqGtKuq1yIIqn0Z2Le2xiiAoesL08J4U8w9OkPWYGSZAkXYSuig3jTXWLYdyaw9W9-gW3t6DviYRU4hQ2pJ_PGUJ46FnzMB-5vHCsqfXjSVv5Q8DuS1-UW4iR_MdY26ZAphFgDcc0J5JicvwduY1fnnaY95eJoxLoifQK2bFE73Gdom0g" alt="Colorful mineral terraces of Dallol in the Danakil Depression" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-card-hover ease-card-hover">
+              <span class="absolute bottom-space-3 left-space-3 inline-flex items-center h-[24px] px-space-3 rounded-full bg-light-cat-adventure-bg text-light-cat-adventure-text font-caption text-caption font-semibold" data-design-text-token="caption">Adventure</span>
+              <button type="button" aria-label="Add Danakil Depression to trip" title="Add to trip" onclick="toggleTrip(this, &#39;Danakil Depression&#39;)" class="absolute top-space-3 right-space-3 w-[40px] h-[40px] rounded-full bg-light-surface text-light-on-surface shadow-[0_1px_2px_rgba(30,27,24,0.12)] inline-flex items-center justify-center hover:bg-light-primary-soft hover:text-light-primary transition-colors duration-state-change">
+                <i data-lucide="plus" class="w-5 h-5" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a href="/destinations/danakil" class="p-space-5 flex-1 flex flex-col gap-space-2">
+              <div class="flex items-center justify-between gap-space-2">
+                <h3 class="font-h3 text-h3 text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h3">Danakil Depression</h3>
+                <span class="inline-flex items-center gap-space-1 font-small text-small font-semibold tabular-nums">
+                  <i data-lucide="star" class="w-4 h-4 fill-light-accent text-light-accent" aria-hidden="true"></i>
+                  <span data-design-text-token="small">4.8</span>
+                </span>
+              </div>
+              <p class="inline-flex items-center gap-space-1 font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted">
+                <i data-lucide="map-pin" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                <span data-design-text-token="small">Afar</span>
+              </p>
+              <p class="font-body text-body text-light-on-surface-muted dark:text-dark-on-surface-muted line-clamp-2 flex-1" data-design-text-token="body">
+                Acidic sulfur springs, vast salt flats, and the glowing lava lake of Erta Ale.
+              </p>
+              <div class="pt-space-3 mt-space-1 border-t border-light-border dark:border-dark-border flex items-center justify-between">
+                <span class="inline-flex items-center gap-space-1 font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted">
+                  <i data-lucide="clock" class="w-4 h-4" aria-hidden="true"></i>
+                  <span data-design-text-token="small">3–4 days</span>
+                </span>
+                <span class="font-small text-small font-semibold text-light-primary dark:text-dark-primary" data-design-text-token="small">View →</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Card 3: Gondar -->
+          <article class="relative group flex flex-col bg-light-surface dark:bg-dark-surface rounded-lg border border-light-border dark:border-dark-border shadow-[0_1px_2px_rgba(30,27,24,0.06),0_1px_3px_rgba(30,27,24,0.08)] dark:shadow-none hover:-translate-y-1 hover:shadow-[0_4px_12px_rgba(30,27,24,0.08),0_2px_4px_rgba(30,27,24,0.06)] transition-all duration-card-hover ease-card-hover overflow-hidden">
+            <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-alt dark:bg-dark-surface-alt">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8P7u9a72E27tH0pS33DVs89vt1grN4Z_GNj_O5FdN39cMB1MuB6pqiENNU1EmLTL2cY4iMY3-abRlxg4lpevMn5uoUgEY2Sexrky-m2yDVsTbOlsyPr7km0shz4A0tvS5bn3htAhVGkCD0JEUPesuzfn0Opm7C8Cib9ldkni9o5TWXSVjDkWEoNfMjEVPSeynGkQWmy1h1rZdR4B1oCFQkwtyzphhgKKr7jKUk366R6sNQ_z-" alt="Fasil Ghebbi royal castles in Gondar" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-card-hover ease-card-hover">
+              <span class="absolute bottom-space-3 left-space-3 inline-flex items-center h-[24px] px-space-3 rounded-full bg-light-cat-history-bg text-light-cat-history-text font-caption text-caption font-semibold" data-design-text-token="caption">History</span>
+              <button type="button" aria-label="Add Gondar to trip" title="Add to trip" onclick="toggleTrip(this, &#39;Gondar&#39;)" class="absolute top-space-3 right-space-3 w-[40px] h-[40px] rounded-full bg-light-surface text-light-on-surface shadow-[0_1px_2px_rgba(30,27,24,0.12)] inline-flex items-center justify-center hover:bg-light-primary-soft hover:text-light-primary transition-colors duration-state-change">
+                <i data-lucide="plus" class="w-5 h-5" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a href="/destinations/gondar" class="p-space-5 flex-1 flex flex-col gap-space-2">
+              <div class="flex items-center justify-between gap-space-2">
+                <h3 class="font-h3 text-h3 text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h3">Gondar</h3>
+                <span class="inline-flex items-center gap-space-1 font-small text-small font-semibold tabular-nums">
+                  <i data-lucide="star" class="w-4 h-4 fill-light-accent text-light-accent" aria-hidden="true"></i>
+                  <span data-design-text-token="small">4.7</span>
+                </span>
+              </div>
+              <p class="inline-flex items-center gap-space-1 font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted">
+                <i data-lucide="map-pin" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                <span data-design-text-token="small">Amhara</span>
+              </p>
+              <p class="font-body text-body text-light-on-surface-muted dark:text-dark-on-surface-muted line-clamp-2 flex-1" data-design-text-token="body">
+                17th-century royal stone castles, painted churches, and the gateway to the Simien Mountains.
+              </p>
+              <div class="pt-space-3 mt-space-1 border-t border-light-border dark:border-dark-border flex items-center justify-between">
+                <span class="inline-flex items-center gap-space-1 font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted">
+                  <i data-lucide="clock" class="w-4 h-4" aria-hidden="true"></i>
+                  <span data-design-text-token="small">1–2 days</span>
+                </span>
+                <span class="font-small text-small font-semibold text-light-primary dark:text-dark-primary" data-design-text-token="small">View →</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3.4 Explore by interest -->
+      <section class="pb-space-9 max-w-[1200px] mx-auto px-space-6">
+        <div class="flex flex-col gap-space-2 mb-space-6">
+          <span class="font-caption text-caption uppercase text-light-primary dark:text-dark-primary" data-design-text-token="caption">WHAT MOVES YOU</span>
+          <h2 class="font-h2 text-h2 text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h2">Explore by interest</h2>
+        </div>
+
+        <div class="grid grid-cols-3 gap-space-5">
+          <a href="/destinations?category=History" class="group relative h-[200px] rounded-lg overflow-hidden bg-dark-bg focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-primary/40">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2y9zp_-8QutATbDnYUisPx58mTTx4oU1PJTUr798myH5lbPOpdZgtEyk5Sjq26Q4ousae0Lk66KD7sO_MfZyHrKAfITEQFzfT8o5z5ex_KSMpl1Q7-P7lC4xe1UCO6Y0pr4tnq_FP4OS3zzmcNB-RDQ44SevBESMF-TIlPY_aV8Siq6R7_Xcjwsps1QQu1gX8rtc67dk4oBQrYFtaFwDdFK2Kv5h0qzZWDq7FWDguV2k-f5_4skSsB7t6" alt="Ancient stone obelisk of Axum" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-card-hover ease-card-hover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 via-dark-bg/25 to-transparent" aria-hidden="true"></div>
+            <div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary">
+              <i data-lucide="landmark" class="w-6 h-6 text-light-accent" aria-hidden="true"></i>
+              <h3 class="font-h3 text-h3" data-design-text-token="h3">History</h3>
+            </div>
+          </a>
+
+          <a href="/destinations?category=Nature" class="group relative h-[200px] rounded-lg overflow-hidden bg-dark-bg focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-primary/40">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBR0q2wUp1NcMVDdWryKeGltTggS07OH-QF7FqS5VcEXMy-MECsR3EcwbaD8biURGCsJT0Tv-fBGnhepqthps81xx7ZDz-GUENIP73buKboJ1Cf24_o63UIwuKLCpS0uJpwwdI2qMrTkshUdvzWGGZ2PGAMqLGnvU8Pxx0RQHjkGb83a5ft5di1z-iLe7Ok9E--SKZ0w9LXEUGAVsvnTJnZ9rjvnKmje7DjtLOLd3oMNlwzB22uGGVOhO8" alt="Lush highlands and waterfalls near Lake Tana" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-card-hover ease-card-hover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 via-dark-bg/25 to-transparent" aria-hidden="true"></div>
+            <div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary">
+              <i data-lucide="mountain" class="w-6 h-6 text-light-accent" aria-hidden="true"></i>
+              <h3 class="font-h3 text-h3" data-design-text-token="h3">Nature</h3>
+            </div>
+          </a>
+
+          <a href="/destinations?category=Adventure" class="group relative h-[200px] rounded-lg overflow-hidden bg-dark-bg focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-primary/40">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbMTFKRXMg_IpWZiCy_2pzdrBAnDav6L2kW3tZTJhpmNWnRGhMdc0rIh9jjToek6BI1EOsSXY5WURPygjVNo1A41K0YS5xseA63YxN2-gC3WyhYkGWJon3i3zFjBiMhMPXpBqi4xfAiMmeWyWB_Yv2P_XtRUXVraq3kS2_fxR5BciCQ5b7aCVKWsDI35gnCMa6KoF82fpTQVlEFfh2mmgZXrmdHjFRg0TBA9ep24wNGC8XNhHmXsX4nCc_-g" alt="Hikers along a dramatic Ethiopian mountain ridge" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-card-hover ease-card-hover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 via-dark-bg/25 to-transparent" aria-hidden="true"></div>
+            <div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary">
+              <i data-lucide="tent" class="w-6 h-6 text-light-accent" aria-hidden="true"></i>
+              <h3 class="font-h3 text-h3" data-design-text-token="h3">Adventure</h3>
+            </div>
+          </a>
+
+          <a href="/destinations?category=Culture" class="group relative h-[200px] rounded-lg overflow-hidden bg-dark-bg focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-primary/40">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYpiBUCFxMMT80dJ3oWAK4kInEkVFiKmWLDYupYY0hYsGG1JjoCVV9OvKF9sP-mNzqUWJ_lfBbYRW1mAv41bJq7bRcAWODMC9GBKkIJSRgzXxlQMMuVrbSO1ZEfRI8nv4bgq21wNlHd_v83U1VNgT_7hyLua_igoeNOjVT-wsj-g8nT6plnTQv2WQTEaXpdupAUemfQXhufNAVyO3fTRW45A_le81sIcdFUuj18YTK1aAVm9u9XTODBIcw" alt="Traditional Ethiopian cotton Habesha kemis celebration" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-card-hover ease-card-hover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 via-dark-bg/25 to-transparent" aria-hidden="true"></div>
+            <div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary">
+              <i data-lucide="music" class="w-6 h-6 text-light-accent" aria-hidden="true"></i>
+              <h3 class="font-h3 text-h3" data-design-text-token="h3">Culture</h3>
+            </div>
+          </a>
+
+          <a href="/destinations?category=City" class="group relative h-[200px] rounded-lg overflow-hidden bg-dark-bg focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-primary/40">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBLWqbidgSj4HuPTCD6wbwgu_oNwaNyGrIdB_FbplOYPpwkUD54N5VoPXNNQ69m0usIGKBhLM4Nsn_Aik3C81UmJuWO16MpB2A8oATFjwOmK2WWRgTz4dunIA-cRpnkn3YRoRV3z4oiAWy8LLJK2gkaDbIn77viqx3oD3zUX8xj8kGSyV2lRsvPV1l7GDxpc6MnB_GadivACsDPDqwnlf1_NJcmPs17Ql1jFZLeF0eaX0_OlmgFSwR" alt="Addis Ababa skyline at dusk" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-card-hover ease-card-hover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 via-dark-bg/25 to-transparent" aria-hidden="true"></div>
+            <div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary">
+              <i data-lucide="building-2" class="w-6 h-6 text-light-accent" aria-hidden="true"></i>
+              <h3 class="font-h3 text-h3" data-design-text-token="h3">Cities</h3>
+            </div>
+          </a>
+
+          <a href="/culture" class="group relative h-[200px] rounded-lg overflow-hidden bg-dark-bg focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-primary/40">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtbUqRzNejw5X8wm9jv_5q47_GfeJi1QQ5HQOWvMJ2MKcQgYmKW6NBnglcZSqAHNbKIVpYofdRUZ-o4PZSbsv6GpE9o8ETf4w3X8606P2XjLi0-7PPY8HsnXFBASsUTQ-4YUarY3xRgY0K2pee5txkpR7Ds7uSUJmt7XrGvW0RmWSPiAg1BaZem37NUwpQHHYg67WUYYG2TVAe65NbQHjYAp8fQixBE7BlEQm7q00HxgLjWS16FE2k" alt="Ethiopian coffee ceremony with clay jebena pot" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-card-hover ease-card-hover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 via-dark-bg/25 to-transparent" aria-hidden="true"></div>
+            <div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary">
+              <i data-lucide="coffee" class="w-6 h-6 text-light-accent" aria-hidden="true"></i>
+              <h3 class="font-h3 text-h3" data-design-text-token="h3">Food</h3>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 3.5 Upcoming event highlight -->
+      <section class="py-space-9 bg-light-surface-alt dark:bg-dark-surface-alt">
+        <div class="max-w-[1200px] mx-auto px-space-6 grid grid-cols-12 gap-space-7 items-center">
+          <div class="col-span-6">
+            <div class="aspect-[4/3] rounded-lg overflow-hidden shadow-[0_4px_12px_rgba(30,27,24,0.08)] dark:shadow-none">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvKq76FVGkvwsrYSl-64dxjiTd-wskGiheFQvMm-uB_D4JEs3oFb2e_SRUeYjt-NAclgx2t5ymmKhIm-wXkogr7F1GoAHkLLgEFAHBeEA1Pvj58Z52aTudOYDFrjm_d1xUfHYV9bDIelf1itKfYqfukdEpnpQaptdUuIA9-Xt27OLP6ic6Akp47pT58SbVQ6skZBki5h1nvugzOi7wTBMbPRRnSeuXn4N5jsAZWrlngaT9sGUUVw" alt="Timket Ethiopian Epiphany celebration in Gondar with ceremonial umbrellas" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <div class="col-span-6 flex flex-col gap-space-4">
+            <span class="font-caption text-caption uppercase text-light-primary dark:text-dark-primary" data-design-text-token="caption">NEXT CELEBRATION</span>
+            <h2 class="font-h2 text-h2 text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h2">Timket — Ethiopian Epiphany</h2>
+            <p class="inline-flex items-center gap-space-2 font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted">
+              <i data-lucide="calendar" class="w-4 h-4 text-light-primary dark:text-dark-primary" aria-hidden="true"></i>
+              <span data-design-text-token="small">January 19 – 20, 2027 · Gondar &amp; Lalibela</span>
+            </p>
+            <p class="font-body text-body text-light-on-surface-muted dark:text-dark-on-surface-muted line-clamp-2" data-design-text-token="body">
+              Thousands gather at dawn around Fasilides&#39; Bath in white cotton robes as gilded tabots are blessed beneath embroidered umbrellas.
+            </p>
+
+            <!-- Countdown -->
+            <div class="flex items-center gap-space-3 py-space-2" aria-label="Countdown to Timket">
+              <div class="w-[72px] h-[72px] rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border flex flex-col items-center justify-center">
+                <span id="cd-days" class="font-h2 text-h2 leading-none text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="h2">41</span>
+                <span class="font-caption text-caption uppercase text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="caption">Days</span>
+              </div>
+              <div class="w-[72px] h-[72px] rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border flex flex-col items-center justify-center">
+                <span id="cd-hours" class="font-h2 text-h2 leading-none text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="h2">14</span>
+                <span class="font-caption text-caption uppercase text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="caption">Hours</span>
+              </div>
+              <div class="w-[72px] h-[72px] rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border flex flex-col items-center justify-center">
+                <span id="cd-mins" class="font-h2 text-h2 leading-none text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="h2">20</span>
+                <span class="font-caption text-caption uppercase text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="caption">Mins</span>
+              </div>
+              <div class="w-[72px] h-[72px] rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border flex flex-col items-center justify-center">
+                <span id="cd-secs" class="font-h2 text-h2 leading-none text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="h2">45</span>
+                <span class="font-caption text-caption uppercase text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="caption">Secs</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-space-3 pt-space-1">
+              <a href="/events" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-space-2 h-[44px] px-space-5 rounded-md bg-light-primary text-light-on-primary font-small text-small font-semibold hover:bg-light-primary-hover transition-colors duration-state-change">
+                <span data-design-text-token="small">See all events</span>
+              </a>
+              <button type="button" onclick="toggleTrip(this, &#39;Timket Celebration&#39;)" class="inline-flex items-center justify-center gap-space-2 h-[44px] px-space-5 rounded-md bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-small text-small font-semibold hover:bg-light-surface-alt dark:hover:bg-dark-surface-alt transition-colors duration-state-change">
+                <i data-lucide="plus" class="w-4 h-4" aria-hidden="true"></i>
+                <span data-design-text-token="small">Add to trip</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3.6 Taste of Ethiopia -->
+      <section class="py-space-9 max-w-[1200px] mx-auto px-space-6">
+        <div class="flex items-end justify-between gap-space-4 mb-space-7">
+          <div class="flex flex-col gap-space-2">
+            <span class="font-caption text-caption uppercase text-light-primary dark:text-dark-primary" data-design-text-token="caption">FOOD &amp; COFFEE</span>
+            <h2 class="font-h2 text-h2 text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h2">A taste of Ethiopia</h2>
+          </div>
+          <a href="/culture" class="inline-flex items-center gap-space-1 font-small text-small font-semibold text-light-primary dark:text-dark-primary hover:underline" data-design-text-token="small">
+            <span>Explore culture</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-4 gap-space-6">
+          <a href="/culture?tab=food" class="group flex flex-col items-center text-center gap-space-3">
+            <div class="w-[120px] h-[120px] rounded-full overflow-hidden border-4 border-light-surface dark:border-dark-surface shadow-[0_1px_3px_rgba(30,27,24,0.12)]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQY2auXHkPQsd23b8I2fBu0lI1wd32KCSvZHJxWuLhwDG4RUY7B5fizTdGy1EnEvPFYkfaWMrryI3IDymY4-fDNFS9niKemZ_ZL2y9SW1iHxR0czDkO3KebDPRY2MXgbUmF3gG07a0nRgVEbESfG_-nKQzNkBzzcDMuRk4MOyFqz9djWXQtP4lWBEvBO93A-6ExDNWmRR0_OtNRqWuHfQPEBbyXODMsJhuQADfdVRkUJc8_KEb" alt="Injera sourdough flatbread with colorful stews" class="w-full h-full object-cover group-hover:scale-[1.06] transition-transform duration-card-hover">
+            </div>
+            <h3 class="font-h3 text-h3 text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h3">Injera</h3>
+            <p class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="small">Spongy teff flatbread shared at every meal</p>
+          </a>
+
+          <a href="/culture?tab=food" class="group flex flex-col items-center text-center gap-space-3">
+            <div class="w-[120px] h-[120px] rounded-full overflow-hidden border-4 border-light-surface dark:border-dark-surface shadow-[0_1px_3px_rgba(30,27,24,0.12)]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD423vPjZHNsf9DXqV7ZCifJ4ny2Y0wJu52a6Ns2ydzBq7Q9UkKVzSQ_MhaZTN1YyWVe2Tk303PUeUxvVLyv4gBzQRxLUGqXta3Zfh1bPbjqYFn3VT3VaBpa6e7nsx4LTFoSwC9P2hTSvYdIEZvdrYH605qKPmlDvHEQQzpjbPZCkmW0qYP4wAxJNfLfNMRkEpWWm-WD6Hhp_kzp0NZ7FevEi0z2RNadXm-1uepK4l0BFMsVlFWXpjT" alt="Doro Wat spiced chicken stew with boiled egg" class="w-full h-full object-cover group-hover:scale-[1.06] transition-transform duration-card-hover">
+            </div>
+            <h3 class="font-h3 text-h3 text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h3">Doro Wat</h3>
+            <p class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="small">Slow-simmered berbere chicken stew</p>
+          </a>
+
+          <a href="/culture?tab=food" class="group flex flex-col items-center text-center gap-space-3">
+            <div class="w-[120px] h-[120px] rounded-full overflow-hidden border-4 border-light-surface dark:border-dark-surface shadow-[0_1px_3px_rgba(30,27,24,0.12)]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2uA6IXkw73cXpgfdZaC-3jc22nfg4FcFjxHjX31BqYCrxkGB18woHLPkVTjmBbaHiZunQYsuoaXtriJGjJkDsTlk9KK1mpG8dJVB9iv2c7dKI353ieR5sSTh_7YzcXq-u6weo_hhEXMkXD94_k0ctxChV63W19besx-2R5Lu7G80s49W8q6R_rfnnJVZx0dvIg87SH_cxVwPHQjBG4Nvok0OlhAE7Tf6FIFW5CJwW_7ggIQ" alt="Kitfo spiced minced beef with ayib cheese" class="w-full h-full object-cover group-hover:scale-[1.06] transition-transform duration-card-hover">
+            </div>
+            <h3 class="font-h3 text-h3 text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h3">Kitfo</h3>
+            <p class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="small">Spiced minced beef with fresh ayib cheese</p>
+          </a>
+
+          <a href="/culture?tab=coffee" class="group flex flex-col items-center text-center gap-space-3">
+            <div class="w-[120px] h-[120px] rounded-full overflow-hidden border-4 border-light-surface dark:border-dark-surface shadow-[0_1px_3px_rgba(30,27,24,0.12)]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrArUjlUleL9j1SeIeqRZwX5O_Oi0kO0FukC67uCByWdIw7ebZWxWLSvxGPzRYvjz1ySFxV2NcCquiHw2cReITBTljjUHpdHLs2jNMzJnMjuknqXWDOrfJq0J0KbvKK9Zs9xsYxk9ywDqCOzEjyYjbdRPMYmyVgohvS_MjkDH9UPPGsJP2hbuXKNux7tL7gKPVrnpDrWL1tLcrpCm6xQFcf68rjpBuPRf2DQv0z78HGWIdAp2Aw" alt="Traditional Ethiopian coffee ceremony with jebena pot" class="w-full h-full object-cover group-hover:scale-[1.06] transition-transform duration-card-hover">
+            </div>
+            <h3 class="font-h3 text-h3 text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h3">Coffee Ceremony</h3>
+            <p class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="small">Three unhurried rounds roasted over embers</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- 3.7 Call-to-action banner -->
+      <section class="pb-space-9 max-w-[1200px] mx-auto px-space-6">
+        <div class="relative rounded-xl bg-light-primary text-light-on-primary p-space-8 overflow-hidden text-center flex flex-col items-center gap-space-4">
+          <div class="absolute inset-0 tibeb-pattern pointer-events-none" aria-hidden="true"></div>
+          <h2 class="relative font-h2 text-h2 text-balance" data-design-text-token="h2">Ready to start your journey?</h2>
+          <p class="relative font-body text-body-lg text-light-on-primary/90 max-w-prose" data-design-text-token="body-lg">
+            Build your own itinerary in minutes and save it for later.
+          </p>
+          <a href="/planner" class="relative mt-space-2 inline-flex items-center justify-center h-[52px] px-space-6 rounded-md bg-light-surface text-light-primary font-body text-body font-semibold hover:bg-light-surface-alt focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-light-accent transition-colors duration-state-change">
+            <span data-design-text-token="body">Start planning</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- 2.3 Footer -->
+    <footer class="bg-light-surface-alt dark:bg-dark-surface-alt pt-space-8 pb-space-6 border-t border-light-border dark:border-dark-border">
+      <div class="max-w-[1200px] mx-auto px-space-6">
+        <div class="grid grid-cols-4 gap-space-6 pb-space-7">
+          <div class="flex flex-col gap-space-3">
+            <a href="#top" class="inline-flex items-center gap-space-2">
+              <span class="inline-flex items-center justify-center w-[28px] h-[28px] rounded-full bg-light-accent text-light-on-surface">
+                <i data-lucide="sun" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+              <span class="font-display text-h3 font-bold text-light-on-surface dark:text-dark-on-surface" data-design-text-token="h3">
+                Discover <span class="text-light-primary dark:text-dark-primary">Ethiopia</span>
+              </span>
+            </a>
+            <p class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="small">
+              Thirteen months of sunshine, three thousand years of history.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-space-2">
+            <h3 class="font-small text-small font-semibold text-light-on-surface dark:text-dark-on-surface mb-space-1" data-design-text-token="small">Explore</h3>
+            <a href="/destinations" class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted hover:text-light-primary" data-design-text-token="small">Destinations</a>
+            <a href="/culture" class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted hover:text-light-primary" data-design-text-token="small">Culture</a>
+            <a href="/events" class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted hover:text-light-primary" data-design-text-token="small">Events</a>
+            <a href="/gallery" class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted hover:text-light-primary" data-design-text-token="small">Gallery</a>
+          </div>
+
+          <div class="flex flex-col gap-space-2">
+            <h3 class="font-small text-small font-semibold text-light-on-surface dark:text-dark-on-surface mb-space-1" data-design-text-token="small">Plan</h3>
+            <a href="/planner" class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted hover:text-light-primary" data-design-text-token="small">My Trip</a>
+            <a href="/tools" class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted hover:text-light-primary" data-design-text-token="small">Travel Tools</a>
+            <a href="/contact" class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted hover:text-light-primary" data-design-text-token="small">Contact</a>
+          </div>
+
+          <div class="flex flex-col gap-space-2">
+            <h3 class="font-small text-small font-semibold text-light-on-surface dark:text-dark-on-surface mb-space-1" data-design-text-token="small">Team</h3>
+            <a href="/about" class="font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted hover:text-light-primary" data-design-text-token="small">About us</a>
+            <a href="https://github.com" target="_blank" rel="noreferrer" class="inline-flex items-center gap-space-2 font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted hover:text-light-primary" data-design-text-token="small">
+              <i data-lucide="github" class="w-4 h-4" aria-hidden="true"></i>
+              <span>GitHub repo</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-space-5 border-t border-light-border dark:border-dark-border flex items-center justify-between font-small text-small text-light-on-surface-muted dark:text-dark-on-surface-muted">
+          <span data-design-text-token="small">© 2026 Discover Ethiopia · Built by our team of 8</span>
+          <a href="#top" class="hover:text-light-primary" data-design-text-token="small">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast container -->
+  <div id="toast-container" class="fixed bottom-space-5 right-space-5 z-50 flex flex-col gap-space-2" aria-live="polite"></div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+
+      // Sticky navbar scroll behavior
+      const navbar = document.getElementById('site-navbar');
+      const logoAccent = document.getElementById('logo-accent');
+      const onScroll = () => {
+        if (window.scrollY > 80) {
+          navbar.classList.remove('text-light-on-primary');
+          navbar.classList.add('bg-light-surface/85', 'dark:bg-dark-surface/85', 'backdrop-blur-md', 'border-b', 'border-light-border', 'dark:border-dark-border', 'text-light-on-surface', 'dark:text-dark-on-surface');
+          if (logoAccent) {
+            logoAccent.classList.remove('text-light-accent');
+            logoAccent.classList.add('text-light-primary', 'dark:text-dark-primary');
+          }
+        } else {
+          navbar.classList.add('text-light-on-primary');
+          navbar.classList.remove('bg-light-surface/85', 'dark:bg-dark-surface/85', 'backdrop-blur-md', 'border-b', 'border-light-border', 'dark:border-dark-border', 'text-light-on-surface', 'dark:text-dark-on-surface');
+          if (logoAccent) {
+            logoAccent.classList.add('text-light-accent');
+            logoAccent.classList.remove('text-light-primary', 'dark:text-dark-primary');
+          }
+        }
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      // Theme toggle
+      const themeBtn = document.getElementById('theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          const isDark = document.documentElement.classList.toggle('dark');
+          try { localStorage.setItem('discover-ethiopia-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+        });
+      }
+
+      // Live countdown to Timket Jan 19, 2027
+      const target = new Date('2027-01-19T06:00:00+03:00').getTime();
+      const updateCountdown = () => {
+        const diff = Math.max(0, target - Date.now());
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        const s = Math.floor((diff % 60000) / 1000);
+        const elD = document.getElementById('cd-days');
+        const elH = document.getElementById('cd-hours');
+        const elM = document.getElementById('cd-mins');
+        const elS = document.getElementById('cd-secs');
+        if (elD) elD.textContent = String(d);
+        if (elH) elH.textContent = String(h).padStart(2, '0');
+        if (elM) elM.textContent = String(m).padStart(2, '0');
+        if (elS) elS.textContent = String(s).padStart(2, '0');
+      };
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    });
+
+    let tripCount = 2;
+    function toggleTrip(btn, name) {
+      const added = btn.dataset.added === 'true';
+      btn.dataset.added = added ? 'false' : 'true';
+      tripCount = Math.max(0, tripCount + (added ? -1 : 1));
+      const badge = document.getElementById('trip-count-badge');
+      if (badge) {
+        badge.textContent = String(tripCount);
+        badge.classList.toggle('hidden', tripCount === 0);
+      }
+      const container = document.getElementById('toast-container');
+      if (container) {
+        const toast = document.createElement('div');
+        toast.className = 'flex items-center gap-space-3 px-space-4 py-space-3 rounded-md bg-light-on-surface text-light-bg shadow-[0_4px_12px_rgba(30,27,24,0.16)] font-small text-small';
+        toast.textContent = added ? `${name} removed from your trip` : `${name} added to your trip`;
+        container.appendChild(toast);
+        setTimeout(() => toast.remove(), 3000);
+      }
+    }
+  </script>
+
+
+</body></html>

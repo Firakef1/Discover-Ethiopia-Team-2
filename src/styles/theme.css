@@ -1,0 +1,116 @@
+/* =========================================================================
+   DESIGN TOKENS: owned by Student 1 (Layout, Home & About)
+   -------------------------------------------------------------------------
+   Copied from the Stitch design (docs/design/html/*.html → tailwind.config).
+   Token names match the design, without the `light-` / `dark-` prefix.
+
+   Every token works with ALL styling choices:
+     • Plain CSS / CSS Modules:  color: var(--color-primary);
+     • Tailwind:                 className="bg-primary text-on-primary rounded-lg"
+
+   Dark mode: the `.dark` block below swaps the values, so if you use these
+   tokens your component supports dark mode automatically.
+
+   Other students: USE these tokens, don't change them. Need a new one? Ask Student 1.
+   ========================================================================= */
+
+@theme {
+  /* Surfaces & text */
+  --color-bg: #fbf8f3;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f3eee6;
+  --color-on-surface: #1e1b18;
+  --color-on-surface-muted: #6b645c;
+  --color-border: #e7e1d8;
+
+  /* Brand */
+  --color-primary: #1f6f50;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #185a41;
+  --color-primary-soft: #e3f1ea;
+  --color-on-primary-soft: #1f6f50;
+  --color-accent: #e3a82b;
+  --color-accent-soft: #fbf0d6;
+  --color-on-accent-soft: #8a6110;
+
+  /* Status */
+  --color-danger: #c0392b;
+  --color-on-danger: #ffffff;
+  --color-danger-soft: #fbe5e2;
+  --color-on-danger-soft: #a3301f;
+  --color-success: #2e7d4f;
+
+  /* Category badges (History, Nature, Adventure, Culture, City, Food) */
+  --color-cat-history-bg: #f3e8ff;
+  --color-cat-history-text: #6b3fa0;
+  --color-cat-nature-bg: #e3f1ea;
+  --color-cat-nature-text: #1f6f50;
+  --color-cat-adventure-bg: #fde9dd;
+  --color-cat-adventure-text: #ae4e1e;
+  --color-cat-culture-bg: #fbf0d6;
+  --color-cat-culture-text: #8a6110;
+  --color-cat-city-bg: #e3eef8;
+  --color-cat-city-text: #2c5e8a;
+  --color-cat-food-bg: #fbe5e2;
+  --color-cat-food-text: #a3301f;
+
+  /* Fonts (loaded in index.html) */
+  --font-display: 'Fraunces', serif; /* headings */
+  --font-sans: 'Inter', system-ui, sans-serif; /* body text (Tailwind's default font) */
+  --font-ethiopic: 'Noto Sans Ethiopic', sans-serif; /* Amharic text: ሰላም */
+
+  /* Corners */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Spacing scale used in the design: 4, 8, 12, 16, 24, 32, 48, 64, 96 px.
+     In Tailwind these are p-1, p-2, p-3, p-4, p-6, p-8, p-12, p-16, p-24. */
+}
+
+.dark {
+  --color-bg: #14120f;
+  --color-surface: #1e1b17;
+  --color-surface-alt: #27231e;
+  --color-on-surface: #f3eee7;
+  --color-on-surface-muted: #a39b91;
+  --color-border: #2e2a25;
+
+  --color-primary: #3fa37a;
+  --color-on-primary: #14120f;
+  --color-primary-hover: #4db88b;
+  --color-primary-soft: #1c3229;
+  --color-on-primary-soft: #4db88b;
+  --color-accent: #f0b940;
+  --color-accent-soft: #3a2f17;
+  --color-on-accent-soft: #f0b940;
+
+  --color-danger: #e5655a;
+  --color-on-danger: #14120f;
+  --color-danger-soft: #3a1e1b;
+  --color-on-danger-soft: #e5655a;
+  --color-success: #4cb97a;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-on-surface);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

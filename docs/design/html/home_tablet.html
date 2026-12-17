@@ -1,0 +1,262 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Ethiopia — Tablet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-bg': '#FBF8F3',
+        'light-surface': '#FFFFFF',
+        'light-surface-alt': '#F3EEE6',
+        'light-on-surface': '#1E1B18',
+        'light-on-surface-muted': '#6B645C',
+        'light-border': '#E7E1D8',
+        'light-primary': '#1F6F50',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-hover': '#185A41',
+        'light-primary-soft': '#E3F1EA',
+        'light-on-primary-soft': '#1F6F50',
+        'light-accent': '#E3A82B',
+        'light-accent-soft': '#FBF0D6',
+        'light-on-accent-soft': '#8A6110',
+        'light-danger': '#C0392B',
+        'light-on-danger': '#FFFFFF',
+        'light-danger-soft': '#FBE5E2',
+        'light-on-danger-soft': '#A3301F',
+        'light-success': '#2E7D4F',
+        'light-cat-history-bg': '#F3E8FF',
+        'light-cat-history-text': '#6B3FA0',
+        'light-cat-nature-bg': '#E3F1EA',
+        'light-cat-nature-text': '#1F6F50',
+        'light-cat-adventure-bg': '#FDE9DD',
+        'light-cat-adventure-text': '#AE4E1E',
+        'light-cat-culture-bg': '#FBF0D6',
+        'light-cat-culture-text': '#8A6110',
+        'light-cat-city-bg': '#E3EEF8',
+        'light-cat-city-text': '#2C5E8A',
+        'light-cat-food-bg': '#FBE5E2',
+        'light-cat-food-text': '#A3301F',
+        'dark-bg': '#14120F',
+        'dark-surface': '#1E1B17',
+        'dark-surface-alt': '#27231E',
+        'dark-on-surface': '#F3EEE7',
+        'dark-on-surface-muted': '#A39B91',
+        'dark-border': '#2E2A25',
+        'dark-primary': '#3FA37A',
+        'dark-on-primary': '#14120F',
+        'dark-primary-hover': '#4DB88B',
+        'dark-primary-soft': '#1C3229',
+        'dark-on-primary-soft': '#4DB88B',
+        'dark-accent': '#F0B940',
+        'dark-accent-soft': '#3A2F17',
+        'dark-on-accent-soft': '#F0B940',
+        'dark-danger': '#E5655A',
+        'dark-on-danger': '#14120F',
+        'dark-danger-soft': '#3A1E1B',
+        'dark-on-danger-soft': '#E5655A',
+        'dark-success': '#4CB97A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'space-1': '4px',
+        'space-2': '8px',
+        'space-3': '12px',
+        'space-4': '16px',
+        'space-5': '24px',
+        'space-6': '32px',
+        'space-7': '48px',
+        'space-8': '64px',
+        'space-9': '96px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'h1': ['"Fraunces"', 'sans-serif'],
+        'h2': ['"Fraunces"', 'sans-serif'],
+        'h3': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'small': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+        'ethiopic': ['"Noto Sans Ethiopic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'h1': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'h1-mobile': ['30px', { lineHeight: '36px', fontWeight: '700' }],
+        'h2': ['30px', { lineHeight: '38px', fontWeight: '600' }],
+        'h2-mobile': ['24px', { lineHeight: '30px', fontWeight: '600' }],
+        'h3': ['20px', { lineHeight: '26px', fontWeight: '600' }],
+        'h3-mobile': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '29px', fontWeight: '400' }],
+        'body': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'small': ['14px', { lineHeight: '21px', fontWeight: '500' }],
+        'caption': ['12px', { lineHeight: '17px', letterSpacing: '0.72px', fontWeight: '500' }],
+        'ethiopic': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'card-hover': '200ms',
+        'modal-enter': '200ms',
+        'page-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'modal-enter': '0ms',
+        'page-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'ease-out',
+        'modal-enter': 'ease-out',
+        'page-enter': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Noto+Sans+Ethiopic:wght@400;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-light-bg text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Tablet Navbar (<1024px: My Trip icon + Menu button) -->
+    <header class="fixed top-0 inset-x-0 z-40 h-[64px] text-light-on-primary">
+      <div class="h-full px-space-5 flex items-center justify-between">
+        <a href="/" class="inline-flex items-center gap-space-2">
+          <span class="inline-flex items-center justify-center w-[28px] h-[28px] rounded-full bg-light-accent text-light-on-surface"><i data-lucide="sun" class="w-4 h-4" aria-hidden="true"></i></span>
+          <span class="font-display text-h3 font-bold">Discover <span class="text-light-accent">Ethiopia</span></span>
+        </a>
+        <div class="flex items-center gap-space-2">
+          <a href="/planner" aria-label="My Trip" class="relative inline-flex items-center justify-center w-[44px] h-[44px] rounded-full bg-light-surface text-light-on-surface border border-light-border">
+            <i data-lucide="luggage" class="w-5 h-5 text-light-primary" aria-hidden="true"></i>
+            <span class="absolute -top-space-1 -right-space-1 inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-light-accent text-light-on-surface font-caption text-caption font-semibold">2</span>
+          </a>
+          <button type="button" aria-label="Open menu" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded-full hover:bg-light-on-primary/15"><i data-lucide="menu" class="w-6 h-6" aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero -->
+      <section class="relative min-h-[620px] flex items-center overflow-hidden bg-dark-bg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtWxuVFhzXFmBu2TvSwcJ9d9tjxqUUbUtNpMNHoUOrd0OqKP3gqcqUhTrA-8-rdV2XCAJQOrMZxeC8x8w7CNM-wPFYa7v2zo_xlfCUu3ot1coLvVYK7ZoEWk-ZVohhV7oQ35u1Xy0qV-J4aNTBr6C_AYenTZtrNKKxsYPYpF7W81iP08pBQOpmDbKr5sLP2anUn43kir2VVdaMjmEy0GO8h9neLFkw-Q83TU18TC__xFrTSzTZ23xIchFU3Xc69UE" alt="Simien Mountains" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-bg/85 via-dark-bg/50 to-dark-bg/20" aria-hidden="true"></div>
+        <div class="relative z-10 w-full px-space-5 pt-space-8 pb-space-9 max-w-[580px] flex flex-col gap-space-4">
+          <span class="font-caption text-caption uppercase text-light-accent font-semibold">LAND OF ORIGINS</span>
+          <h1 class="font-display text-display text-light-on-primary">Discover the heart of Ethiopia</h1>
+          <p class="font-body text-body-lg text-light-on-primary/90">Ancient churches carved from rock, mountains above the clouds, and the world&#39;s first cup of coffee.</p>
+          <div class="flex items-center gap-space-4 pt-space-2">
+            <a href="/destinations" class="inline-flex items-center gap-space-2 h-[48px] px-space-6 rounded-md bg-light-primary text-light-on-primary font-body text-body font-semibold">Explore destinations <i data-lucide="arrow-right" class="w-5 h-5" aria-hidden="true"></i></a>
+            <a href="/planner" class="inline-flex items-center h-[48px] px-space-6 rounded-md border-[1.5px] border-light-on-primary text-light-on-primary font-body text-body font-semibold">Plan a trip</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats strip -->
+      <section class="relative z-20 -mt-space-7 px-space-5">
+        <div class="bg-light-surface rounded-lg border border-light-border shadow-md grid grid-cols-4 divide-x divide-light-border">
+          <div class="p-space-4 text-center"><span class="font-display text-h2 text-light-primary block tabular-nums">9</span><span class="font-small text-small text-light-on-surface-muted">UNESCO Sites</span></div>
+          <div class="p-space-4 text-center"><span class="font-display text-h2 text-light-primary block tabular-nums">80+</span><span class="font-small text-small text-light-on-surface-muted">Languages</span></div>
+          <div class="p-space-4 text-center"><span class="font-display text-h2 text-light-primary block tabular-nums">13</span><span class="font-small text-small text-light-on-surface-muted">Months of sun</span></div>
+          <div class="p-space-4 text-center"><span class="font-display text-h2 text-light-primary block tabular-nums">3,000+</span><span class="font-small text-small text-light-on-surface-muted">Years of history</span></div>
+        </div>
+      </section>
+
+      <!-- Featured destinations (2-col on tablet) -->
+      <section class="py-space-8 px-space-5">
+        <div class="flex items-end justify-between mb-space-5">
+          <div><span class="font-caption text-caption uppercase text-light-primary">WHERE TO GO</span><h2 class="font-h2 text-h2">Featured destinations</h2></div>
+          <a href="/destinations" class="font-small text-small font-semibold text-light-primary">View all →</a>
+        </div>
+        <div class="grid grid-cols-2 gap-space-5">
+          <article class="bg-light-surface rounded-lg border border-light-border overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAXE37EaV3zNF62pZ5ixQHcXqZZeMU7E4gN5du0MROWsRUqQCmmJ2dOJ5FaarDtYYg9I-QrWZ2QMoNRwG9PQRuUN55UOK03x7nW_i-SLX8relIXnhyYK9IWs5OjN03OfCpWksf2VdjT5A1torsYLzar_RnsK-yf5C5Y1Fua14aq5SvVynLdAcy1TPYb8FX7chpo2bIet0tAZFPoMmvJ-dU2RpTNxILKkZI31Kc4X3VC6IY57twkvAU" alt="Lalibela" class="w-full h-full object-cover"><span class="absolute bottom-space-3 left-space-3 h-[24px] px-space-3 rounded-full bg-light-cat-history-bg text-light-cat-history-text font-caption text-caption font-semibold inline-flex items-center">History</span></div>
+            <div class="p-space-5 flex flex-col gap-space-2">
+              <div class="flex justify-between"><h3 class="font-h3 text-h3">Lalibela</h3><span class="inline-flex items-center gap-space-1 font-small text-small font-semibold"><i data-lucide="star" class="w-4 h-4 fill-light-accent text-light-accent" aria-hidden="true"></i> 4.9</span></div>
+              <p class="font-body text-body text-light-on-surface-muted line-clamp-2">Rock-hewn churches of the 12th century carved from living red volcanic stone.</p>
+            </div>
+          </article>
+          <article class="bg-light-surface rounded-lg border border-light-border overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAuQqVsMRPKPsQY8uJ_niXdwljSog5zEPDyVWCo_WBQwMJ5aH5CjsqQsLjX9_ei-PTk_YqGtKuq1yIIqn0Z2Le2xiiAoesL08J4U8w9OkPWYGSZAkXYSuig3jTXWLYdyaw9W9-gW3t6DviYRU4hQ2pJ_PGUJ46FnzMB-5vHCsqfXjSVv5Q8DuS1-UW4iR_MdY26ZAphFgDcc0J5JicvwduY1fnnaY95eJoxLoifQK2bFE73Gdom0g" alt="Danakil Depression" class="w-full h-full object-cover"><span class="absolute bottom-space-3 left-space-3 h-[24px] px-space-3 rounded-full bg-light-cat-adventure-bg text-light-cat-adventure-text font-caption text-caption font-semibold inline-flex items-center">Adventure</span></div>
+            <div class="p-space-5 flex flex-col gap-space-2">
+              <div class="flex justify-between"><h3 class="font-h3 text-h3">Danakil Depression</h3><span class="inline-flex items-center gap-space-1 font-small text-small font-semibold"><i data-lucide="star" class="w-4 h-4 fill-light-accent text-light-accent" aria-hidden="true"></i> 4.8</span></div>
+              <p class="font-body text-body text-light-on-surface-muted line-clamp-2">Acidic sulfur springs, vast salt flats, and the glowing lava lake of Erta Ale.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Explore by interest (2x3 on tablet) -->
+      <section class="pb-space-8 px-space-5">
+        <span class="font-caption text-caption uppercase text-light-primary">WHAT MOVES YOU</span>
+        <h2 class="font-h2 text-h2 mb-space-5">Explore by interest</h2>
+        <div class="grid grid-cols-2 gap-space-4">
+          <a href="/destinations?category=History" class="relative h-[180px] rounded-lg overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA2y9zp_-8QutATbDnYUisPx58mTTx4oU1PJTUr798myH5lbPOpdZgtEyk5Sjq26Q4ousae0Lk66KD7sO_MfZyHrKAfITEQFzfT8o5z5ex_KSMpl1Q7-P7lC4xe1UCO6Y0pr4tnq_FP4OS3zzmcNB-RDQ44SevBESMF-TIlPY_aV8Siq6R7_Xcjwsps1QQu1gX8rtc67dk4oBQrYFtaFwDdFK2Kv5h0qzZWDq7FWDguV2k-f5_4skSsB7t6" alt="History" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 to-transparent"></div><div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary"><i data-lucide="landmark" class="w-6 h-6 text-light-accent" aria-hidden="true"></i><h3 class="font-h3 text-h3">History</h3></div></a>
+          <a href="/destinations?category=Nature" class="relative h-[180px] rounded-lg overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBR0q2wUp1NcMVDdWryKeGltTggS07OH-QF7FqS5VcEXMy-MECsR3EcwbaD8biURGCsJT0Tv-fBGnhepqthps81xx7ZDz-GUENIP73buKboJ1Cf24_o63UIwuKLCpS0uJpwwdI2qMrTkshUdvzWGGZ2PGAMqLGnvU8Pxx0RQHjkGb83a5ft5di1z-iLe7Ok9E--SKZ0w9LXEUGAVsvnTJnZ9rjvnKmje7DjtLOLd3oMNlwzB22uGGVOhO8" alt="Nature" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 to-transparent"></div><div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary"><i data-lucide="mountain" class="w-6 h-6 text-light-accent" aria-hidden="true"></i><h3 class="font-h3 text-h3">Nature</h3></div></a>
+          <a href="/destinations?category=Adventure" class="relative h-[180px] rounded-lg overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDbMTFKRXMg_IpWZiCy_2pzdrBAnDav6L2kW3tZTJhpmNWnRGhMdc0rIh9jjToek6BI1EOsSXY5WURPygjVNo1A41K0YS5xseA63YxN2-gC3WyhYkGWJon3i3zFjBiMhMPXpBqi4xfAiMmeWyWB_Yv2P_XtRUXVraq3kS2_fxR5BciCQ5b7aCVKWsDI35gnCMa6KoF82fpTQVlEFfh2mmgZXrmdHjFRg0TBA9ep24wNGC8XNhHmXsX4nCc_-g" alt="Adventure" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 to-transparent"></div><div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary"><i data-lucide="tent" class="w-6 h-6 text-light-accent" aria-hidden="true"></i><h3 class="font-h3 text-h3">Adventure</h3></div></a>
+          <a href="/destinations?category=Culture" class="relative h-[180px] rounded-lg overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCYpiBUCFxMMT80dJ3oWAK4kInEkVFiKmWLDYupYY0hYsGG1JjoCVV9OvKF9sP-mNzqUWJ_lfBbYRW1mAv41bJq7bRcAWODMC9GBKkIJSRgzXxlQMMuVrbSO1ZEfRI8nv4bgq21wNlHd_v83U1VNgT_7hyLua_igoeNOjVT-wsj-g8nT6plnTQv2WQTEaXpdupAUemfQXhufNAVyO3fTRW45A_le81sIcdFUuj18YTK1aAVm9u9XTODBIcw" alt="Culture" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 to-transparent"></div><div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary"><i data-lucide="music" class="w-6 h-6 text-light-accent" aria-hidden="true"></i><h3 class="font-h3 text-h3">Culture</h3></div></a>
+          <a href="/destinations?category=City" class="relative h-[180px] rounded-lg overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDBLWqbidgSj4HuPTCD6wbwgu_oNwaNyGrIdB_FbplOYPpwkUD54N5VoPXNNQ69m0usIGKBhLM4Nsn_Aik3C81UmJuWO16MpB2A8oATFjwOmK2WWRgTz4dunIA-cRpnkn3YRoRV3z4oiAWy8LLJK2gkaDbIn77viqx3oD3zUX8xj8kGSyV2lRsvPV1l7GDxpc6MnB_GadivACsDPDqwnlf1_NJcmPs17Ql1jFZLeF0eaX0_OlmgFSwR" alt="Cities" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 to-transparent"></div><div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary"><i data-lucide="building-2" class="w-6 h-6 text-light-accent" aria-hidden="true"></i><h3 class="font-h3 text-h3">Cities</h3></div></a>
+          <a href="/culture" class="relative h-[180px] rounded-lg overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBtbUqRzNejw5X8wm9jv_5q47_GfeJi1QQ5HQOWvMJ2MKcQgYmKW6NBnglcZSqAHNbKIVpYofdRUZ-o4PZSbsv6GpE9o8ETf4w3X8606P2XjLi0-7PPY8HsnXFBASsUTQ-4YUarY3xRgY0K2pee5txkpR7Ds7uSUJmt7XrGvW0RmWSPiAg1BaZem37NUwpQHHYg67WUYYG2TVAe65NbQHjYAp8fQixBE7BlEQm7q00HxgLjWS16FE2k" alt="Food" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 to-transparent"></div><div class="absolute bottom-space-4 left-space-4 flex items-center gap-space-2 text-light-on-primary"><i data-lucide="coffee" class="w-6 h-6 text-light-accent" aria-hidden="true"></i><h3 class="font-h3 text-h3">Food</h3></div></a>
+        </div>
+      </section>
+
+      <!-- Event highlight (2-col on tablet) -->
+      <section class="py-space-8 px-space-5 bg-light-surface-alt grid grid-cols-2 gap-space-6 items-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvKq76FVGkvwsrYSl-64dxjiTd-wskGiheFQvMm-uB_D4JEs3oFb2e_SRUeYjt-NAclgx2t5ymmKhIm-wXkogr7F1GoAHkLLgEFAHBeEA1Pvj58Z52aTudOYDFrjm_d1xUfHYV9bDIelf1itKfYqfukdEpnpQaptdUuIA9-Xt27OLP6ic6Akp47pT58SbVQ6skZBki5h1nvugzOi7wTBMbPRRnSeuXn4N5jsAZWrlngaT9sGUUVw" alt="Timket" class="aspect-[4/3] w-full rounded-lg object-cover">
+        <div class="flex flex-col gap-space-3">
+          <span class="font-caption text-caption uppercase text-light-primary">NEXT CELEBRATION</span>
+          <h2 class="font-h2 text-h2">Timket — Epiphany</h2>
+          <p class="font-small text-small text-light-on-surface-muted">January 19 – 20, 2027 · Gondar &amp; Lalibela</p>
+          <a href="/events" class="self-start h-[44px] px-space-5 rounded-md bg-light-primary text-light-on-primary font-small text-small font-semibold inline-flex items-center">See all events</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (2x2 on tablet) -->
+    <footer class="bg-light-surface-alt pt-space-8 pb-space-6 px-space-5 border-t border-light-border">
+      <div class="grid grid-cols-2 gap-space-6 pb-space-6">
+        <div class="flex flex-col gap-space-2">
+          <span class="font-display text-h3 font-bold">Discover <span class="text-light-primary">Ethiopia</span></span>
+          <p class="font-small text-small text-light-on-surface-muted">Thirteen months of sunshine, three thousand years of history.</p>
+        </div>
+        <div class="flex flex-col gap-space-2">
+          <h3 class="font-small text-small font-semibold">Explore</h3>
+          <a href="/destinations" class="font-small text-small text-light-on-surface-muted">Destinations</a>
+          <a href="/culture" class="font-small text-small text-light-on-surface-muted">Culture</a>
+          <a href="/events" class="font-small text-small text-light-on-surface-muted">Events</a>
+        </div>
+        <div class="flex flex-col gap-space-2">
+          <h3 class="font-small text-small font-semibold">Plan</h3>
+          <a href="/planner" class="font-small text-small text-light-on-surface-muted">My Trip</a>
+          <a href="/tools" class="font-small text-small text-light-on-surface-muted">Travel Tools</a>
+          <a href="/contact" class="font-small text-small text-light-on-surface-muted">Contact</a>
+        </div>
+        <div class="flex flex-col gap-space-2">
+          <h3 class="font-small text-small font-semibold">Team</h3>
+          <a href="/about" class="font-small text-small text-light-on-surface-muted">About us</a>
+          <a href="https://github.com" class="font-small text-small text-light-on-surface-muted">GitHub repo</a>
+        </div>
+      </div>
+      <div class="pt-space-4 border-t border-light-border flex justify-between font-small text-small text-light-on-surface-muted">
+        <span>© 2026 Discover Ethiopia</span>
+        <a href="#" class="text-light-primary font-semibold">Back to top ↑</a>
+      </div>
+    </footer>
+  </div>
+  <script>document.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });</script>
+
+
+</body></html>

@@ -1,0 +1,9 @@
+/* ⚠️ SHARED FILE: global entry stylesheet. You should not need to edit this.
+   - Colours, fonts and dark mode live in ./styles/theme.css (owned by Student 1).
+   - Put the styles for YOUR feature next to your components, as
+     MyComponent.module.css (CSS Modules), plain .css, or Tailwind classes. */
+@import 'tailwindcss';
+@import './styles/theme.css';
+
+/* Tailwind's `dark:` prefix follows the `.dark` class on <html>, which the theme toggle sets. */
+@custom-variant dark (&:where(.dark, .dark *));
